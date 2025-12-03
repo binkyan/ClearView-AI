@@ -1,0 +1,5 @@
+{
+  "name": "ClearView AI",
+  "description": "A professional AI-powered tool to remove watermarks from images and reconstruct clean videos using Gemini and Veo models.",
+  "requestFramePermissions": []
+}
